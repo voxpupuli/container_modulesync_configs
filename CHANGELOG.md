@@ -2,6 +2,53 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.8.0](https://github.com/voxpupuli/container_modulesync_configs/tree/v1.8.0) (2026-12-04)
+
+[Full Changelog](https://github.com/voxpupuli/container_modulesync_configs/compare/v1.7.0...v1.8.0)
+
+**Implemented enhancements:**
+
+- feat: add publish\_manifest\_if for the manifest job [\#115](https://github.com/voxpupuli/container_modulesync_configs/pull/115) ([bootc](https://github.com/bootc))
+- feat: add container-openvoxdb-postgres [\#107](https://github.com/voxpupuli/container_modulesync_configs/pull/107) ([rwaffen](https://github.com/rwaffen))
+
+**Fixed bugs:**
+
+- fix: remove pull\_request event to not run twice [\#133](https://github.com/voxpupuli/container_modulesync_configs/pull/133) ([rwaffen](https://github.com/rwaffen))
+- fix: set permissions completly and add pull\_reqest event [\#131](https://github.com/voxpupuli/container_modulesync_configs/pull/131) ([rwaffen](https://github.com/rwaffen))
+
+**Merged pull requests:**
+
+- chore\(deps\): update ruby/setup-ruby action to v1.348.0 [\#132](https://github.com/voxpupuli/container_modulesync_configs/pull/132) ([renovate[bot]](https://github.com/apps/renovate))
+- feat\(renovate\): track npm versions pinned by Containerfile ARG [\#130](https://github.com/voxpupuli/container_modulesync_configs/pull/130) ([alaunay](https://github.com/alaunay))
+- chore\(deps\): update ruby/setup-ruby action to v1.347.0 [\#129](https://github.com/voxpupuli/container_modulesync_configs/pull/129) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update ruby/setup-ruby action to v1.345.0 [\#128](https://github.com/voxpupuli/container_modulesync_configs/pull/128) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update github/codeql-action action to v4.39.5 [\#127](https://github.com/voxpupuli/container_modulesync_configs/pull/127) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update ruby/setup-ruby action to v1.344.0 [\#126](https://github.com/voxpupuli/container_modulesync_configs/pull/126) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update anchore/scan-action action to v7.4.3 [\#125](https://github.com/voxpupuli/container_modulesync_configs/pull/125) ([renovate[bot]](https://github.com/apps/renovate))
+- feat: add publish\_manifest\_checkout for the manifest job [\#124](https://github.com/voxpupuli/container_modulesync_configs/pull/124) ([bootc](https://github.com/bootc))
+- chore\(deps\): update davidanson/markdownlint-cli2-action action to v25.1.0 [\#123](https://github.com/voxpupuli/container_modulesync_configs/pull/123) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update github/codeql-action action to v4.39.4 [\#122](https://github.com/voxpupuli/container_modulesync_configs/pull/122) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update ruby/setup-ruby action to v1.343.0 [\#121](https://github.com/voxpupuli/container_modulesync_configs/pull/121) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update docker/login-action action to v4.8.0 [\#120](https://github.com/voxpupuli/container_modulesync_configs/pull/120) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update davidanson/markdownlint-cli2-action action to v25 [\#119](https://github.com/voxpupuli/container_modulesync_configs/pull/119) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update docker/login-action action to v4.7.0 [\#118](https://github.com/voxpupuli/container_modulesync_configs/pull/118) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update github/codeql-action action to v4.39.3 [\#117](https://github.com/voxpupuli/container_modulesync_configs/pull/117) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update ruby/setup-ruby action to v1.336.0 [\#116](https://github.com/voxpupuli/container_modulesync_configs/pull/116) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update github/codeql-action action to v4.39.0 [\#114](https://github.com/voxpupuli/container_modulesync_configs/pull/114) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update ruby/setup-ruby action to v1.329.0 [\#113](https://github.com/voxpupuli/container_modulesync_configs/pull/113) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update github/codeql-action action to v4.38.3 [\#112](https://github.com/voxpupuli/container_modulesync_configs/pull/112) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update actions/upload-artifact action to v7.0.2 [\#110](https://github.com/voxpupuli/container_modulesync_configs/pull/110) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update ruby/setup-ruby action to v1.327.0 [\#109](https://github.com/voxpupuli/container_modulesync_configs/pull/109) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update github/codeql-action action to v4.38.2 [\#108](https://github.com/voxpupuli/container_modulesync_configs/pull/108) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update github/codeql-action action to v4.38.1 [\#106](https://github.com/voxpupuli/container_modulesync_configs/pull/106) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update docker/build-push-action action to v7.4.0 [\#105](https://github.com/voxpupuli/container_modulesync_configs/pull/105) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update ruby/setup-ruby action to v1.326.0 [\#104](https://github.com/voxpupuli/container_modulesync_configs/pull/104) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update redhat-plumbers-in-action/differential-shellcheck action to v5.5.7 [\#103](https://github.com/voxpupuli/container_modulesync_configs/pull/103) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update github/codeql-action action to v4.38.0 [\#102](https://github.com/voxpupuli/container_modulesync_configs/pull/102) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update anchore/scan-action action to v7.4.2 [\#101](https://github.com/voxpupuli/container_modulesync_configs/pull/101) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update anchore/scan-action action to v7.4.1 [\#100](https://github.com/voxpupuli/container_modulesync_configs/pull/100) ([renovate[bot]](https://github.com/apps/renovate))
+- feat: add agent contribution guide for AI-assisted work [\#48](https://github.com/voxpupuli/container_modulesync_configs/pull/48) ([rwaffen](https://github.com/rwaffen))
+
 ## [v1.7.0](https://github.com/voxpupuli/container_modulesync_configs/tree/v1.7.0) (2026-08-27)
 
 [Full Changelog](https://github.com/voxpupuli/container_modulesync_configs/compare/v1.6.0...v1.7.0)
